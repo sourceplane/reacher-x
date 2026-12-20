@@ -1,5 +1,11 @@
 # 🆁 ReacherX
 
+<!-- orunbase:about:start -->
+> **Built with [Orunbase](https://orunbase.com)**, the foundation for your software factory. This product started from an Orunbase baseline, a well-architected starting point for its stack and business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code, so coding agents get full context and work within the platform's standards.
+>
+> [Orunbase baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Open-source `△` Agentic platform and infrastructure that works 24/7 across X/Twitter and LinkedIn to find, qualify, enrich, and help you reach the right people. Apollo and Clay alternative for founders and teams who want to close fast without requiring specific sales tool knowledge and expertise.
 
 <div align="left">
